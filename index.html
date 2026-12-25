@@ -1,226 +1,216 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Hakku's | Anwesh Shrestha</title>
-<meta name="claude:search" content="Hakku's gaming profile — neon gaming atmosphere, animated cyber background, hobbies and social links.">
-<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-:root{box-sizing:border-box;color-scheme:dark;--bg:#050711;--ink:#eef6ff;--card:rgba(12,18,36,.82);--accent:#00e5ff;--on:#031018;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media(prefers-color-scheme:light){:root:not([data-theme="light"]){color-scheme:dark}}
-:root[data-theme="dark"]{color-scheme:dark;--bg:#050711;--ink:#eef6ff;--card:rgba(12,18,36,.82);--accent:#00e5ff;--on:#031018}
-:root[data-theme="light"]{color-scheme:light;--bg:#edf4ff;--ink:#101a30;--card:rgba(255,255,255,.88);--accent:#087eaa;--on:#fff}
-:root[data-theme="light"] body{background:radial-gradient(ellipse at 50% -20%,#d6eaff 0%,#edf4ff 52%,#ffffff 100%);color:var(--ink)}
-:root[data-theme="light"] .card{background:linear-gradient(145deg,rgba(255,255,255,.96),rgba(225,239,255,.94));border-color:rgba(8,126,170,.24);box-shadow:0 10px 30px rgba(31,74,120,.10),inset 0 0 24px rgba(8,126,170,.025)}
-:root[data-theme="light"] a.card:hover,:root[data-theme="light"] a.card:focus-visible{background:linear-gradient(145deg,rgba(8,126,170,.16),rgba(120,87,255,.12));color:#101a30}
-:root[data-theme="light"] button{background:rgba(255,255,255,.9);border-color:rgba(8,126,170,.4);color:#101a30}
-:root[data-theme="light"] .biz{background:linear-gradient(rgba(255,255,255,.96),rgba(255,255,255,.96)) padding-box,linear-gradient(var(--angle),#087eaa,#7857ff,#ff69a6,#087eaa) border-box}
-:root[data-theme="light"] #quote{color:#087eaa}
-
-html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
-*{box-sizing:inherit}
-body{margin:0;background:radial-gradient(ellipse at 50% -20%,#15254a 0%,#070b18 48%,#03050b 100%);background-attachment:fixed;color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif}
-.wrap{max-width:860px;margin:auto;padding:0 20px}
-nav{display:flex;gap:22px;align-items:center;justify-content:flex-end;padding-top:22px;flex-wrap:wrap}
-nav a{color:inherit;text-decoration:none;transition:color .2s}nav a:hover{color:var(--accent)}
-
-button{font:inherit;color:inherit;background:rgba(13,24,45,.85);border:1px solid rgba(0,229,255,.35);border-radius:99px;padding:8px 16px;cursor:pointer}
-header{padding:82px 0 64px}
-h1{font-family:Orbitron,Inter,sans-serif;font-size:clamp(3rem,13vw,7rem);line-height:.98;font-weight:800;letter-spacing:-.06em;margin:0 0 20px;overflow-wrap:anywhere;text-shadow:0 0 22px rgba(0,229,255,.28),0 0 55px rgba(117,79,255,.2)}
-header p{max-width:34ch;font-size:1.25rem}
-.btn{display:inline-block;background:var(--accent);color:var(--on);padding:12px 24px;border-radius:99px;text-decoration:none}
-h2{font-size:2rem;margin:40px 0 16px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
-.card{background:linear-gradient(145deg,rgba(16,28,54,.9),rgba(7,12,25,.86));border:1px solid rgba(0,229,255,.18);box-shadow:0 10px 35px rgba(0,0,0,.22),inset 0 0 24px rgba(0,229,255,.025);backdrop-filter:blur(10px);border-radius:18px;padding:24px;color:inherit;text-decoration:none;font-size:1.3rem;transition:transform .25s,border-color .25s,box-shadow .25s}
-a.card:hover,a.card:focus-visible{background:linear-gradient(145deg,rgba(0,229,255,.18),rgba(117,79,255,.16));border-color:var(--accent);color:#fff;transform:translateY(-5px);box-shadow:0 0 24px rgba(0,229,255,.16)}
-footer{padding:48px 0 24px}
-@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-#chip{position:fixed;inset:0;width:100%;height:100%;z-index:-1;opacity:.72;pointer-events:none}
-#quote{font-size:clamp(1.1rem,3.5vw,1.45rem);font-weight:500;color:var(--accent);min-height:3.2em;line-height:1.6}
-#quote::after{content:"|";margin-left:2px;animation:blink 1s step-end infinite}
-@keyframes blink{50%{opacity:0}}
-@media(prefers-reduced-motion:reduce){#quote::after{animation:none}}
-body{overflow-wrap:anywhere}
-nav a,nav button,.btn{min-height:44px;display:inline-flex;align-items:center}
-@media(max-width:600px){body{font-size:16px}nav{justify-content:center}header{padding:40px 0 32px;text-align:center}header p{margin-left:auto;margin-right:auto}h2{font-size:1.5rem}.grid{grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}.card{padding:18px;font-size:1.1rem;text-align:center}#chip{opacity:.2}}
-@media(min-width:1500px){body{font-size:21px}.wrap{max-width:1140px}h1{font-size:9rem}#quote{font-size:1.8rem}}
-.ico{display:inline-block;min-width:1.6em;margin-right:8px;color:var(--accent);font-size:1rem;font-weight:800}
-a.card:hover .ico,a.card:focus-visible .ico{color:inherit}
-.biz{margin-top:48px;padding:8px 20px 32px;text-align:center;border:1px solid transparent;border-radius:24px;background:linear-gradient(rgba(8,14,29,.94),rgba(8,14,29,.94)) padding-box,linear-gradient(var(--angle),#00e5ff,#7857ff,#ff3cac,#00e5ff) border-box;animation:spin 5s linear infinite;box-shadow:0 0 35px rgba(0,229,255,.08)}
-.biz .btn{max-width:100%;overflow-wrap:anywhere;animation:pulse 2s ease-in-out infinite}
-@property --angle{syntax:"<angle>";initial-value:0deg;inherits:false}
-@keyframes spin{to{--angle:360deg}}
-@keyframes pulse{50%{transform:scale(1.05)}}
-@media(prefers-reduced-motion:reduce){.biz,.biz .btn{animation:none}}
-</style>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/js/all.min.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08090d">
+  <meta name="description" content="Hakku's gaming and streaming profile. Gaming, streaming, FPS games, open-world adventures and community.">
+  <title>HAKKU'S | Anwesh Shrestha</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #07080c;
+      --panel: rgba(18, 20, 29, .82);
+      --text: #f4f4f7;
+      --muted: #a4a6b2;
+      --accent: #ff253d;
+      --accent2: #ff6675;
+      --line: rgba(255,255,255,.11);
+      --glow: 0 0 35px rgba(255, 37, 61, .18);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--text);
+      font-family: Inter, sans-serif;
+      background:
+        radial-gradient(ellipse at 50% -15%, rgba(255,37,61,.20), transparent 48%),
+        radial-gradient(ellipse at 10% 45%, rgba(120,10,25,.12), transparent 38%),
+        var(--bg);
+      overflow-x: hidden;
+    }
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      opacity: .16;
+      background-image: linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px),
+                        linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
+      background-size: 42px 42px;
+      mask-image: linear-gradient(to bottom, black, transparent 85%);
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(1080px, calc(100% - 40px)); margin: auto; }
+    nav {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      border-bottom: 1px solid var(--line);
+    }
+    .brand { font: 800 1.05rem Orbitron, sans-serif; letter-spacing: .12em; }
+    .brand span { color: var(--accent); }
+    .nav-links { display: flex; align-items: center; gap: 24px; flex-wrap: wrap; }
+    .nav-links a { color: var(--muted); font-size: .9rem; transition: .2s; }
+    .nav-links a:hover { color: var(--accent2); }
+    button, .btn {
+      font: inherit;
+      cursor: pointer;
+      border: 1px solid rgba(255,37,61,.55);
+      border-radius: 999px;
+      padding: 11px 18px;
+      color: white;
+      background: rgba(255,37,61,.12);
+      transition: transform .2s, background .2s, box-shadow .2s;
+    }
+    button:hover, .btn:hover {
+      transform: translateY(-2px);
+      background: rgba(255,37,61,.24);
+      box-shadow: var(--glow);
+    }
+    header { text-align: center; padding: 76px 0 58px; }
+    .logo-frame {
+      width: min(310px, 72vw);
+      aspect-ratio: 1;
+      margin: 0 auto 28px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 2px solid rgba(255,70,85,.65);
+      box-shadow: 0 0 0 8px rgba(255,37,61,.055), 0 0 55px rgba(255,37,61,.28);
+      background: #08080a;
+    }
+    .logo-frame img { display: block; width: 100%; height: 100%; object-fit: cover; }
+    .eyebrow {
+      color: var(--accent2); font-size: .76rem; font-weight: 800;
+      letter-spacing: .28em; text-transform: uppercase;
+    }
+    h1 {
+      margin: 14px 0 12px;
+      font: 900 clamp(2.5rem, 8vw, 5.5rem)/1 Orbitron, sans-serif;
+      letter-spacing: .035em;
+      text-shadow: 0 0 30px rgba(255,37,61,.22);
+    }
+    h1 span { color: var(--accent); }
+    header p { max-width: 620px; margin: 0 auto 24px; color: var(--muted); line-height: 1.8; }
+    .status { color: #ff8b98; font-size: .78rem; letter-spacing: .16em; text-transform: uppercase; }
+    section { padding: 34px 0 48px; }
+    h2 { margin: 0 0 20px; font: 800 clamp(1.35rem, 4vw, 2rem) Orbitron, sans-serif; }
+    h2::after {
+      content: ""; display: block; width: 58px; height: 3px; margin-top: 12px;
+      background: var(--accent); box-shadow: 0 0 14px var(--accent);
+    }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; }
+    .card {
+      padding: 22px; border: 1px solid var(--line); border-radius: 18px;
+      background: linear-gradient(145deg, rgba(35,23,31,.82), var(--panel));
+      box-shadow: 0 10px 35px rgba(0,0,0,.18);
+      transition: .22s;
+    }
+    .card:hover { transform: translateY(-5px); border-color: rgba(255,37,61,.65); box-shadow: var(--glow); }
+    .card h3 { margin: 0 0 9px; font-size: 1rem; }
+    .card p { margin: 0; color: var(--muted); line-height: 1.65; font-size: .9rem; }
+    .social-card { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .social-card a { color: var(--accent2); font-weight: 700; font-size: .88rem; }
+    .business {
+      margin-top: 12px; padding: 26px; border: 1px solid rgba(255,37,61,.35);
+      border-radius: 20px; background: linear-gradient(120deg, rgba(255,37,61,.12), rgba(20,20,28,.8));
+    }
+    .business p { color: var(--muted); line-height: 1.7; }
+    footer { padding: 30px 0 42px; border-top: 1px solid var(--line); color: var(--muted); text-align: center; font-size: .85rem; }
+    .accent-text { color: var(--accent2); }
+    @media (max-width: 640px) {
+      .wrap { width: min(100% - 28px, 1080px); }
+      nav { padding: 16px 0; align-items: flex-start; }
+      .nav-links { justify-content: flex-end; gap: 12px; }
+      .nav-links a { font-size: .78rem; }
+      .nav-links button { padding: 8px 12px; font-size: .78rem; }
+      header { padding: 52px 0 34px; }
+      .logo-frame { width: min(250px, 70vw); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
+    }
+  </style>
 </head>
 <body>
-<canvas id="chip" aria-hidden="true"></canvas>
-<div class="wrap" id="top">
-<nav><a href="#hobbies-title">Hobbies</a><a href="#links">Socials</a><button id="theme">Change theme</button></nav>
-<header>
-<h1 id="name"></h1>
-<p id="quote" aria-label="Go where the imagination of light takes you"></p>
-<p id="bio"></p>
-<p style="color:#8ea7c9;letter-spacing:.24em;text-transform:uppercase;font-size:.72rem;font-weight:700">Player profile // online</p>
-<a class="btn" href="#links">Follow me</a>
-</header>
-<h2 id="hobbies-title">Things I enjoy</h2>
-<section class="grid" id="hobbies"></section>
-<h2>Find me on</h2>
-<section class="grid" id="links"></section>
-<section class="biz" id="business">
-<h2>Business enquiries</h2>
-<p>For gaming, streaming and collaboration enquiries.</p>
-<a class="btn" href="mailto:shresthaonwesh@gmail.com">Contact Hakku</a>
-</section>
-<footer id="foot"></footer>
-</div>
-<script>
-// EDIT ONLY THIS PART
-const me = {
-  name: "HAKKU'S",
-  bio: "Anwesh Shrestha • Gamer at heart. Welcome to my zone.",
-  hobbies: ["Gaming", "Streaming", "FPS Games", "Open World", "Community"],
-  links: {
-    YouTube: "https://www.youtube.com/@hakkuYTs",
-    Facebook: "https://www.facebook.com/profile.php?id=61577146011977&rdid=KM2At4SivKq5AIFo&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1Qo8CQHGrJ%2F#",
-    Discord: "https://discord.gg/dSANfeEbvu",
-    Instagram: "https://www.instagram.com/onwesh_crestha/",
-    TikTok: "https://www.tiktok.com/@hakku6292?_r=1"
-  }
-};
-// END OF EDIT PART
-const $ = id => document.getElementById(id);
-document.title = $("name").textContent = me.name;
-$("bio").textContent = me.bio;
-$("foot").textContent = "© " + new Date().getFullYear() + " " + me.name;
-for (const h of me.hobbies) {
-  const d = document.createElement("div");
-  d.className = "card";
-  d.textContent = h;
-  const mark = document.createElement("span");
-  mark.className = "ico";
-  mark.setAttribute("aria-hidden", "true");
-  if (h === "Coding") mark.textContent = "</>";
-  else mark.innerHTML = '<i class="fa-solid ' + (h === "Music" ? "fa-music" : h === "Gaming" ? "fa-gamepad" : "fa-star") + '"></i>';
-  d.prepend(mark);
-  $("hobbies").append(d);
-}
-for (const [label, url] of Object.entries(me.links)) {
-  const a = document.createElement("a");
-  Object.assign(a, { className: "card", textContent: label, href: url, target: "_blank", rel: "noopener" });
-  $("links").append(a);
-  const icon = document.createElement("span");
-  icon.className = "ico";
-  icon.setAttribute("aria-hidden", "true");
-  icon.innerHTML = '<i class="fa-brands fa-' + (label === "X" ? "x-twitter" : label.toLowerCase()) + '"></i>';
-  a.prepend(icon);
-}
-$("theme").onclick = () => {
-  const root = document.documentElement;
-  const dark = root.dataset.theme
-    ? root.dataset.theme === "dark"
-    : matchMedia("(prefers-color-scheme: dark)").matches;
-  root.dataset.theme = dark ? "light" : "dark";
-};
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="#top">HAKKU<span>'S</span></a>
+      <div class="nav-links">
+        <a href="#hobbies">Hobbies</a>
+        <a href="#links">Socials</a>
+        <button id="themeButton" type="button">Change theme</button>
+      </div>
+    </nav>
 
-// Quote typing animation
-const text = "ENTER THE GAME. OWN YOUR STORY.";
-let n = 0;
-function type() {
-  $("quote").textContent = text.slice(0, ++n);
-  if (n < text.length) setTimeout(type, 80);
-}
-if (matchMedia("(prefers-reduced-motion: reduce)").matches) $("quote").textContent = text;
-else type();
+    <header id="top">
+      <div class="logo-frame">
+        <!-- Keep logo.jpg in the same folder as this index.html file -->
+        <img src="logo.jpg" alt="Hakku's hooded skull gaming logo">
+      </div>
+      <div class="eyebrow">Gaming • Streaming • Community</div>
+      <h1>HAKKU<span>'S</span></h1>
+      <p>Gamer at heart. Welcome to my zone — gaming, live streams, epic moments and good vibes.</p>
+      <div class="status">● Player profile // online</div>
+      <p style="margin-top:24px"><a class="btn" href="#links">Follow me</a></p>
+    </header>
 
-// Animated neon gaming background: circuit paths, glowing nodes and drifting particles.
-const cv = $("chip"), g = cv.getContext("2d");
-const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
-let W = 0, H = 0, dpr = 1, particles = [];
-function resizeCanvas() {
-  W = window.innerWidth; H = window.innerHeight; dpr = Math.min(window.devicePixelRatio || 1, 2);
-  cv.width = Math.floor(W * dpr); cv.height = Math.floor(H * dpr);
-  cv.style.width = W + "px"; cv.style.height = H + "px";
-  g.setTransform(dpr, 0, 0, dpr, 0, 0);
-  particles = Array.from({length: Math.min(65, Math.floor(W * H / 19000))}, () => ({
-    x: Math.random() * W, y: Math.random() * H,
-    r: Math.random() * 1.7 + .5, speed: Math.random() * .35 + .08,
-    phase: Math.random() * Math.PI * 2
-  }));
-}
-function draw(t = 0) {
-  g.clearRect(0, 0, W, H);
-  // Faint cyber grid.
-  g.lineWidth = 1; g.strokeStyle = "rgba(48,112,180,.10)";
-  const step = 54, offset = (t * .008) % step;
-  for (let x = -step + offset; x < W + step; x += step) {
-    g.beginPath(); g.moveTo(x, 0); g.lineTo(x, H); g.stroke();
-  }
-  for (let y = -step + offset; y < H + step; y += step) {
-    g.beginPath(); g.moveTo(0, y); g.lineTo(W, y); g.stroke();
-  }
-  // Angular circuit traces with animated light pulses.
-  const gap = 115;
-  for (let row = 0; row < Math.ceil(H / gap); row++) {
-    for (let col = 0; col < Math.ceil(W / gap); col++) {
-      const x = col * gap + 22, y = row * gap + 20;
-      const len = 20 + ((row * 17 + col * 13) % 45);
-      g.beginPath();
-      g.moveTo(x, y); g.lineTo(x + len, y); g.lineTo(x + len, y + 18);
-      g.strokeStyle = "rgba(0,210,255,.16)"; g.lineWidth = 1.2; g.stroke();
-      const pulse = (t * .035 + row * 41 + col * 67) % (len + 18);
-      g.beginPath(); g.arc(x + Math.min(pulse, len), y + (pulse > len ? 18 : 0), 2, 0, Math.PI * 2);
-      g.fillStyle = "rgba(0,229,255,.85)"; g.shadowBlur = 12; g.shadowColor = "#00e5ff"; g.fill(); g.shadowBlur = 0;
-    }
-  }
-  // Floating particles.
-  for (const p of particles) {
-    p.y -= p.speed;
-    if (p.y < -8) { p.y = H + 8; p.x = Math.random() * W; }
-    const alpha = .28 + .3 * Math.sin(t * .001 + p.phase);
-    g.beginPath(); g.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-    g.fillStyle = `rgba(105,160,255,${alpha})`; g.shadowBlur = 10; g.shadowColor = "#00d9ff"; g.fill(); g.shadowBlur = 0;
-  }
-  if (!reduced) requestAnimationFrame(draw);
-}
-resizeCanvas(); draw(0);
-window.addEventListener("resize", () => { resizeCanvas(); if (reduced) draw(0); });
-</script>
-<div class="credit">
-  Crafted with <span>♥</span> by
-  <a href="https://princekc04.github.io/Princukc/"
-   target="_blank"
-   rel="noopener noreferrer">ENCRIP</a>
-</div>
+    <main>
+      <section id="hobbies">
+        <h2>Things I enjoy</h2>
+        <div class="grid">
+          <article class="card"><h3>🎮 Gaming</h3><p>Exploring games, completing missions and sharing unforgettable moments.</p></article>
+          <article class="card"><h3>🔴 Streaming</h3><p>Live gaming sessions, fun interactions and connecting with viewers.</p></article>
+          <article class="card"><h3>⚡ FPS Games</h3><p>Competitive gameplay, action and improving my skills.</p></article>
+          <article class="card"><h3>🌆 Open World</h3><p>Discovering open worlds, roleplay adventures and new stories.</p></article>
+          <article class="card"><h3>🤝 Community</h3><p>Meeting gamers, collaborating and building a great community.</p></article>
+        </div>
+      </section>
 
-<style>
-.credit {
-  text-align: center;
-  padding: 18px 10px 25px;
-  font-size: 12px;
-  letter-spacing: 2px;
-  color: #8493aa;
-  opacity: 0.75;
-}
+      <section id="links">
+        <h2>Find me online</h2>
+        <div class="grid">
+          <article class="card social-card"><div><h3>YouTube</h3><p>Gaming videos and live streams</p></div><a href="https://www.youtube.com/@hakkuthegamer" target="_blank" rel="noopener">Visit ↗</a></article>
+          <article class="card social-card"><div><h3>Facebook</h3><p>Updates and gaming clips</p></div><a href="https://www.facebook.com/" target="_blank" rel="noopener">Visit ↗</a></article>
+          <article class="card social-card"><div><h3>Discord</h3><p>Join the community</p></div><a href="https://discord.com/" target="_blank" rel="noopener">Visit ↗</a></article>
+          <article class="card social-card"><div><h3>Instagram</h3><p>Photos and updates</p></div><a href="https://www.instagram.com/" target="_blank" rel="noopener">Visit ↗</a></article>
+          <article class="card social-card"><div><h3>TikTok</h3><p>Short gaming videos</p></div><a href="https://www.tiktok.com/" target="_blank" rel="noopener">Visit ↗</a></article>
+        </div>
+      </section>
 
-.credit span {
-  color: #00e5ff;
-}
+      <section id="business">
+        <div class="business">
+          <h2>Business enquiries</h2>
+          <p>For gaming, streaming and collaboration enquiries, feel free to contact me.</p>
+          <a class="btn" href="mailto:shresthaanwesh@gmail.com">Contact Hakku</a>
+        </div>
+      </section>
+    </main>
 
-.credit a {
-  color: #00e5ff;
-  text-decoration: none;
-  font-weight: 800;
-  transition: 0.3s;
-}
+    <footer>
+      <div>© <span id="year"></span> <span class="accent-text">HAKKU'S</span> · Built for the gaming community.</div>
+    </footer>
+  </div>
 
-.credit a:hover {
-  text-shadow: 0 0 10px #00e5ff;
-}
-</style>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    const themeButton = document.getElementById("themeButton");
+    let alternateTheme = false;
+
+    themeButton.addEventListener("click", () => {
+      alternateTheme = !alternateTheme;
+      document.documentElement.style.setProperty("--accent", alternateTheme ? "#a855f7" : "#ff253d");
+      document.documentElement.style.setProperty("--accent2", alternateTheme ? "#c084fc" : "#ff6675");
+      themeButton.textContent = alternateTheme ? "Red theme" : "Purple theme";
+    });
+  </script>
 </body>
 </html>
